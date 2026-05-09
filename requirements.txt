@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+pysqlite3
+requests
+beautifulsoup4
+feedparser
+python-multipart
